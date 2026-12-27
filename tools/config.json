@@ -1,0 +1,33 @@
+{
+ "n": 5160,
+ "name": "Playful Virtual Reality Planner",
+ "function": "Local playful virtual reality planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#90e0a8",
+ "layout": "headset",
+ "port": 51600,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  18.0,
+  2.25,
+  14.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned VR play sessions",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 46 q0-10 12-10 h60 q12 0 12 10 v20 q0 14-16 14 H70 l-6-8 h-8 l-6 8 H34 q-16 0-16-14 Z\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"42\" cy=\"58\" r=\"6\" fill=\"#90e0a8\"/><circle cx=\"78\" cy=\"58\" r=\"6\" fill=\"#90e0a8\"/><path d=\"M34 96 h52\" stroke=\"#90e0a8\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
