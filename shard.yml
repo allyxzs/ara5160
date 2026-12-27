@@ -1,0 +1,10 @@
+name: ara5160
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Playful Virtual Reality Planner — Local playful virtual reality planner with goals, tasks, deadlines and on-device reminders (ARA 5160, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5160:
+    main: src/main.cr
